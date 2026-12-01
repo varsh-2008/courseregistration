@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+backend/venv/
+backend/coursehub.db
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+.DS_Store

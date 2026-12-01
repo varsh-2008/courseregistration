@@ -1,0 +1,6 @@
+{
+  "name": "CourseHub",
+  "description": "Online Course Registration and Enrollment System with interactive Data Structures and Algorithms Explorer, Waitlist Queue, and Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
